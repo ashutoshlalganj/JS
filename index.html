@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        button{
+            text-align: center;
+            background-color: skyblue;
+            color: white;
+            border-radius: 10px;
+            border: none;
+            margin: 10px;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Bat Ball Stump Game</h1>
+    <button onclick="
+    let computerChoice = generateComputerChoice();
+    let resultMsg = getResult('Bat', computerChoice);
+
+    showResult('Bat', computerChoice, resultMsg);
+    show
+    ">Bat</button>
+
+    <button onchange="
+        computerChoice = generateComputerChoice();
+        resultMsg = getResult('Ball', computerChoice);
+
+        showResult('Ball', computerChoice, resultMsg);
+    ">Ball</button>
+
+    <button onclick="
+        computerChoice = generateComputerChoice();
+        resultMsg = getResult('stump', computerChoice);
+
+        showResult('stump', computerChoice, resultMsg);
+    ">Stump</button>
+
+    <script>
+        let score = {
+            win : 0,
+            loss : 0,
+            tie : 0,
+        };
+
+        function generateComputerChoice(){
+            let randomNumber = Math.random() * 3;
+            if(randomNumber > 0 && randomNumber < 1) return 'Bat';
+            else if(randomNumber < 2) return 'Ball';
+            else if(randomNumber < 3) return 'stump';
+        }
+
+        function getResult(userMove, computerMove){
+            if(userMove === 'Bat'){
+                if(computerChoice ==='Bat'){score.tie++; return `It's a tie.`}
+                else if(computerChoice ==='Ball'){score.win++; return 'User won'}
+                else if(computerChoice === 'stump'){score.loss++; return 'Computer won'}
+            }
+            else if(userMove === 'Ball'){
+                if(computerChoice ==='Ball'){score.tie++; return `It's a tie.`}
+                else if(computerChoice ==='stump'){score.win++; return 'User won'}
+                else if(computerChoice === 'Bat'){score.loss++; return 'Computer won'}
+            }
+            else if(userMove === 'stump'){
+                if(computerChoice ==='stump'){score.tie++; return `It's a tie.`}
+                else if(computerChoice ==='Bat'){score.win++; return 'User won'}
+                else if(computerChoice === 'Ball'){score.loss++; return 'Computer won'}
+            }
+        }
+
+        function showResult(userMove, computerChoice, resultMsg){
+            alert(`You have choosen ${userMove}. Computer Choice is ${computerChoice} 
+            
+                                    ${resultMsg}
+
+            Win : ${score.win},     Loss : ${score.loss},       Tie : ${score.tie}
+            `)
+        }
+    </script>
+</body>
+</html>

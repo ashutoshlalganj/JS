@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Set Time-out / Interval</title>
+</head>
+<body>
+    <script>
+
+//          ==================================================
+//                        SET TIME OUT
+//          ==================================================
+
+
+/*
+        let alarm = function(){
+            console.log('Subha ho gayi, uth jaao.');
+        };
+
+        console.log('Alaram set');
+        setTimeout(alarm, 3000);
+*/
+
+/*
+        let alarm = () => console.log('Subha ho gayi, uth jaao.');
+
+        console.log('Alaram set');
+        setTimeout(alarm, 2000);
+*/
+
+/*
+        console.log('Alaram set');
+        setTimeout(() => console.log('Subha ho gayi, uth jaao.'), 2000);
+*/
+
+/*
+
+        let alarm = () => console.log('Subha ho gayi, uth jaao.');
+
+        let timerId = setTimeout(alarm, 2000);
+         console.log(`Alaram set with timerID: ${timerId}`);
+
+         clearTimeout(timerId);
+*/
+
+
+
+//          ==================================================
+//                        SET INTERVAL
+//          ==================================================
+
+        let alarm = () => console.log(`Subha ho gayi, uth jaao. ${new Date()}`);
+
+        let intervalId = setInterval(alarm, 2000);
+        setTimeout(() => clearInterval(intervalId), 10000);
+
+
+
+
+    </script>
+</body>
+</html>

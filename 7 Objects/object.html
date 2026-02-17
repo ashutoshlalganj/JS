@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Objects</title>
+</head>
+<body>
+
+    <script>
+        /*
+        let project = {
+            company : 'Mango',
+            price : 861,
+            item_name : 'T-shirt'
+        };
+        console.log(project);
+        console.log(project.company)
+        console.log(project.item_name)
+        console.log(project.price)
+
+        project.company = 'Banana'
+        console.log(project);
+        */
+
+        
+        let product = {
+            company : 'Mango',
+            price : 861,
+            'item-name' : 'T-shirt'
+        };
+        //console.log(product['company'])
+        //console.log(product['item-name'])
+        //console.log(product['price'])
+        
+        //let propertyName = 'item-name';
+        //console.log(product[propertyName]);
+
+        delete product['company'];
+        delete product.price;
+        console.log(product);
+
+
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice 1</title>
+    <style>
+        .fb, .yt{
+            background-color: skyblue;
+            color: white;
+            text-align: center;
+            border-radius: 1px solid black;    
+        }
+        .bag{
+            background-color: lawngreen;
+            border: none;
+            padding: 5px 15px;
+            border-radius: 10px;
+        }
+        .wishlist{
+            padding: 5px 30px;
+            border: 2px solid black;
+            border-radius: 10px;
+        }
+
+    </style>
+</head>
+<body>
+    <h1>Q.1 Create a button with text click</h1>
+    <button id="click" onclick="alert('Thanks for clicking me')">Click me</button>
+
+    <h1>Q.2 Create 2 bottons with class and id</h1>
+    <button class="fb" onclick="window.open('https://www.facebook.com/','_blank')">Facebook </button>
+    <button class="yt" onclick="window.open('https://www.youtube.com','_blank')">Youtube</button>
+
+    <br>
+    <hr>
+    <button class="bag" onclick="alert('Item has been Added to Bag.')">Add to Bag</button>
+    <button class="wishlist" onclick="alert('Item has been Added to wishlist.')">WISHLIST</button>
+
+    <script>
+
+    </script>
+</body>
+</html>

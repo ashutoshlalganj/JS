@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advance Fuctions</title>
+    <style>
+        .btn-subscribe{
+            font-size: 15px;
+            height: 30px;
+            width: 90px;
+            color: white;
+            background-color: rgb(240, 55, 55);
+            border: none;
+            border-radius: 5px;
+        }
+
+        .js-size-double{
+            font-size: 30px;
+            height: 60px;
+            width: 180px;
+        }
+
+
+    </style>
+</head>
+<body>
+
+    <!--    Q.3     -->
+    <!-- <button class="btn-subscribe" onclick="setTimeout(doubleTheSize, 2000);">Subscribe</button> -->
+
+    <button class="btn-subscribe">Subscribe</button>
+
+    <script>
+        // Q.1
+        //let multiplies = (num1, num2) => num1*num2;
+        //console.log(multiplies(2,3));
+
+
+
+
+/*
+        // Q.2
+
+        let printGreeting = () => console.log('Hello Ashutosh');
+        let runTwice = inputFunction => {
+            inputFunction();
+            inputFunction();
+        };
+
+        runTwice(printGreeting);
+*/
+
+
+
+/*        
+        function greet(name, callback){
+            console.log('Hello '+ name);
+            callback();
+        }
+        function sayHello(){
+            console.log('Good Bye!')
+        }
+        greet('Ashutosh', sayHello);
+*/
+
+
+
+
+/*
+        // Q.3
+
+        function doubleTheSize(){
+            let buttonElement = document.querySelector('.btn-subscribe');
+            buttonElement.classList.add('js-size-double');
+        }
+
+*/
+
+/*
+        // Q.4
+
+        let buttonElement = document.querySelector('.btn-subscribe');
+        buttonElement.addEventListener('click', event => setTimeout(doubleTheSize, 2000))
+
+        function doubleTheSize(){
+            let buttonElement = document.querySelector('.btn-subscribe');
+            buttonElement.classList.add('js-size-double');
+        }
+*/
+
+        // Q.5 
+        let arr = [1,2,3,4,5,6,7,8];
+        let sum = 0;
+        arr.forEach(num => sum += num);
+        console.log(sum);
+
+        // Q.6
+        let squares = arr.map(num => num*num);
+        console.log(squares);
+    </script>
+</body>
+</html>
